@@ -1,0 +1,34 @@
+title: Taryn Davis
+description: Senior Technical Writer | Developer Documentation | Docs-as-Code
+baseurl: ""
+url: "https://taryndavisgit.github.io"
+
+author:
+  name: Taryn Davis
+  email: taryn3davis@gmail.com
+  linkedin: https://linkedin.com/in/tarynedavis/
+  github: https://github.com/taryndavisgit
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-seo-tag
+
+navigation:
+  - title: Home
+    url: /
+  - title: About
+    url: /about/
+  - title: Samples
+    url: /samples/
+  - title: Process
+    url: /process/
+  - title: Contact
+    url: /contact/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
